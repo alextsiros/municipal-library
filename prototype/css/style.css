@@ -1,0 +1,281 @@
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+    background-color: #17365d;
+    color: white;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Logo */
+.logo h1 {
+    font-size: 25px;
+    margin: 0;
+    color: white;
+}
+
+.logo p {
+    font-size: 13px;
+    margin: 5px 0 0;
+    color: #dce5ef;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.main-nav a:hover {
+    background-color: #2b527d;
+}
+
+.main-nav .login-btn {
+    border: 1px solid white;
+}
+
+.main-nav .register-btn {
+    background-color: #d4a84b;
+    color: #17365d;
+    font-weight: bold;
+}
+
+.main-nav .register-btn:hover {
+    background-color: #e8bd62;
+}
+
+/* Hero with background photograph */
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(12, 31, 53, 0.75),
+            rgba(12, 31, 53, 0.75)
+        ),
+        url("../pictures/library-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 110px 20px;
+    color: white;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 36px;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Hero button */
+.hero-btn {
+    display: inline-block;
+    background-color: #d4a84b;
+    color: #17365d;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #e8bd62;
+}
+
+/* Content sections */
+.content-section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.content-section h2 {
+    color: #17365d;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.content-section p {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Services */
+.services {
+    background-color: #ffffff;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+/* Service cards */
+.service-card {
+    background-color: #f4f7fa;
+    padding: 30px 20px;
+    border-radius: 8px;
+    border: 1px solid #e1e6ec;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.service-card h3 {
+    color: #17365d;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.service-card p {
+    font-size: 15px;
+}
+
+/* Contact details */
+.contact-details {
+    margin-top: 30px;
+}
+
+.contact-details h3 {
+    color: #17365d;
+    font-size: 20px;
+}
+
+.contact-details p {
+    line-height: 1.8;
+}
+
+/* Map heading */
+.map-heading {
+    color: #17365d;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Leaflet map */
+#library-map {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    border: 1px solid #d5dce5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    z-index: 0;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive layout for tablets */
+@media (max-width: 900px) {
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 600px) {
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+    .main-nav {
+        gap: 5px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-section {
+        padding: 45px 15px;
+    }
+
+    #library-map {
+        height: 300px;
+    }
+}
